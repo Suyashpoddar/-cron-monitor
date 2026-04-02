@@ -9,8 +9,8 @@ Green = all healthy. Yellow = something is overdue. Red = something failed.
 ## Install
 
 ```bash
-git clone https://github.com/[OWNER]/cron-monitor.git
-cd cron-monitor
+git clone https://github.com/Suyashpoddar/-cron-monitor.git
+cd -cron-monitor
 ./install.sh
 ```
 
